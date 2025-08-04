@@ -29,4 +29,5 @@ document.getElementById("average_grade").textContent = avg.toFixed(2);
 const details = students
   .map(s => `${s.name}: ${s.grade ?? "No Grade"}`)
   .join(" | ");
+
 document.getElementById("student_details").textContent = details;
